@@ -36,7 +36,7 @@ const projects = [
         image: "images/programming.png",
         alt: "Programming and scripting in Python and C++",
         description: "Writing calculation scripts, automation tools, and console applications. Using Python, C++, and version control with Git and GitHub.",
-        tools: ["Python", "C++", "Git & GitHub"],
+        tools: ["Python", "C++", "GitHub"],
         link: ""
     },
     {
