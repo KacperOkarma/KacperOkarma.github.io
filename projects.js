@@ -4,7 +4,7 @@ const projects = [
         image: "images/hardware.png",
         alt: "PC hardware assembly and diagnostics",
         description: "PC assembly, upgrades, maintenance, and troubleshooting of hardware faults. Experience with BIOS/UEFI, operating systems, and diagnostic tools.",
-        tools: ["INF.02", "BIOS/UEFI", "Windows"],
+        tools: ["Diagnostics", "BIOS/UEFI", "Windows"],
         link: ""
     },
     {
@@ -44,7 +44,7 @@ const projects = [
         image: "images/tank.png",
         alt: "Screenshot from the game Tank made in Unity",
         description: "Building 2D and 3D games in Unity using C#. Hands-on experience with projects including a 3D tank game, a 2D vertical space shooter, and 3D map exploration.",
-        tools: ["Unity", "C#", "2D/3D"],
+        tools: ["Unity", "C#", "Blender"],
         link: ""
     }
 ];
