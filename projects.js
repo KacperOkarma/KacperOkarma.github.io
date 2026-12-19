@@ -3,7 +3,7 @@ const projects = [
         title: "PC Hardware & Diagnostics",
         image: "images/hardware.png",
         alt: "PC hardware assembly and diagnostics",
-        description: "PC assembly, upgrades, maintenance, and troubleshooting of hardware faults. Experience with BIOS/UEFI, operating systems, and diagnostic tools (INF.02).",
+        description: "PC assembly, upgrades, maintenance, and troubleshooting of hardware faults. Experience with BIOS/UEFI, operating systems, and diagnostic tools.",
         tools: ["INF.02", "BIOS/UEFI", "Windows"],
         link: ""
     },
@@ -11,7 +11,7 @@ const projects = [
         title: "Networking & Fiber Optics",
         image: "images/networking.png",
         alt: "Networking switches, routers and fiber optics",
-        description: "Configuring switches, routers, and structured cabling. Administration of Windows Server and Linux servers, alongside hands-on fiber optic splicing (INF.02).",
+        description: "Configuring switches, routers, and structured cabling. Administration of Windows Server and Linux servers, alongside hands-on fiber optic splicing.",
         tools: ["Windows Server", "Linux", "Fiber Optics"],
         link: ""
     },
@@ -27,7 +27,7 @@ const projects = [
         title: "Web Development",
         image: "images/webdev.png",
         alt: "Web development and databases",
-        description: "Building responsive websites, basic backends, and relational databases. Working with HTML, CSS, JavaScript, PHP, and SQL (INF.03).",
+        description: "Building responsive websites, basic backends, and relational databases. Working with HTML, CSS, JavaScript, PHP, and SQL.",
         tools: ["HTML/CSS", "JavaScript", "PHP & SQL"],
         link: ""
     },
