@@ -116,7 +116,7 @@ h1, h2 {
     height: 200px;
     border-radius: 50%;
     object-fit: cover;
-    object-position: center 0%;
+    object-position: center 15%; /* przesuwa kadr w górę, żeby nie ucinało włosów */
     box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
     margin-right: 2rem;
 }
