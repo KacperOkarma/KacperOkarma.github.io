@@ -41,7 +41,7 @@ const projects = [
     },
     {
         title: "Game Dev & Unity",
-        image: "images/tank.png",
+        image: "images/zdj6.jpg",
         alt: "Screenshot from the game Tank made in Unity",
         description: "Building 2D and 3D games in Unity using C#. Hands-on experience with projects including a 3D tank game, a 2D vertical space shooter, and 3D map exploration.",
         tools: ["Unity", "C#", "Blender"],
