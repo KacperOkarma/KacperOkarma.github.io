@@ -17,7 +17,7 @@ const projects = [
     },
     {
         title: "Electronics & Circuit Simulation",
-        image: "images/electronics.png",
+        image: "images/zdj3.jpg",
         alt: "Electronic circuit simulation and measurements",
         description: "Analyzing electrical circuits, taking laboratory measurements, and verifying designs before building. Using PSpice / MicroSim Schematics, spreadsheets, and scientific calculators.",
         tools: ["PSpice", "MicroSim", "Spreadsheets"],
@@ -25,7 +25,7 @@ const projects = [
     },
     {
         title: "Web Development",
-        image: "images/webdev.png",
+        image: "images/zdj4jpg",
         alt: "Web development and databases",
         description: "Building responsive websites, basic backends, and relational databases. Working with HTML, CSS, JavaScript, PHP, and SQL.",
         tools: ["HTML/CSS", "JavaScript", "PHP & SQL"],
@@ -33,7 +33,7 @@ const projects = [
     },
     {
         title: "Programming & Scripting",
-        image: "images/programming.png",
+        image: "images/zdj5.jpg",
         alt: "Programming and scripting in Python and C++",
         description: "Writing calculation scripts, automation tools, and console applications. Using Python, C++, and version control with Git and GitHub.",
         tools: ["Python", "C++", "GitHub"],
