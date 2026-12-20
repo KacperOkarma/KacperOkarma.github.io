@@ -1,7 +1,7 @@
 const projects = [
     {
         title: "PC Hardware & Diagnostics",
-        image: "images/zdj1.png",
+        image: "images/zdj1.jpg",
         alt: "PC hardware assembly and diagnostics",
         description: "PC assembly, upgrades, maintenance, and troubleshooting of hardware faults. Experience with BIOS/UEFI, operating systems, and diagnostic tools.",
         tools: ["Diagnostics", "BIOS/UEFI", "Windows"],
@@ -9,7 +9,7 @@ const projects = [
     },
     {
         title: "Networking & Fiber Optics",
-        image: "images/zdj2.png",
+        image: "images/zdj2.jpg",
         alt: "Networking switches, routers and fiber optics",
         description: "Configuring switches, routers, and structured cabling. Administration of Windows Server and Linux servers, alongside hands-on fiber optic splicing.",
         tools: ["Windows Server", "Linux", "Fiber Optics"],
