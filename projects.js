@@ -25,7 +25,7 @@ const projects = [
     },
     {
         title: "Web Development",
-        image: "images/zdj4jpg",
+        image: "images/zdj4.jpg",
         alt: "Web development and databases",
         description: "Building responsive websites, basic backends, and relational databases. Working with HTML, CSS, JavaScript, PHP, and SQL.",
         tools: ["HTML/CSS", "JavaScript", "PHP & SQL"],
